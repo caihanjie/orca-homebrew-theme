@@ -1,8 +1,8 @@
 # Homebrew Theme for Orca
 
-Green-on-black Homebrew-style themes for [Orca](https://github.com/stablyai/orca):
+Black Homebrew-style themes for [Orca](https://github.com/stablyai/orca):
 
-- **Homebrew** app theme (dark) with matching editor code colors
-- **Homebrew** terminal palette
+- **Homebrew** app theme: neutral black and gray UI, with ANSI-colored code highlighting
+- **Homebrew** terminal palette: green on black
 
 A `data` plugin: no code runs. Install it from Settings → Plugins (Alpha) using this repository's Git URL.
