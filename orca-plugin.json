@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "homebrew-theme",
+  "name": "Homebrew Theme",
+  "version": "1.0.0",
+  "description": "Homebrew-style green-on-black app and terminal themes.",
+  "engines": { "orca": ">=1.4.246" },
+  "contributes": {
+    "themes": [
+      { "id": "homebrew", "title": "Homebrew", "path": "themes/homebrew.json" }
+    ],
+    "terminalThemes": [
+      { "id": "homebrew", "title": "Homebrew", "path": "themes/homebrew.terminal.json" }
+    ]
+  }
+}
